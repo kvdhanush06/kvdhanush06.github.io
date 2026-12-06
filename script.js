@@ -250,9 +250,10 @@
         addResponse(
           '<pre>' +
           '<a href="https://github.com/PrefectHQ/fastmcp" target="_blank" rel="noopener">Prefect — FastMCP</a> (25k+ Stars on GitHub)\n' +
+          'Prefect | Open Source Framework\n' +
           '[Open Source Framework Contribution]: Upstream contributions to the primary Python framework implementing the Model Context Protocol (MCP) specification.\n' +
           '- Fixed repeated FastAPI TestClient runs by adding a reusable session-manager wrapper and tests for the non-reentrant Streamable HTTP lifecycle. [PR #3736]\n' +
-          '- Fixed OAuth proxy token exchange to preserve verified upstream identity claims in the resulting access token session state. [PR #3750]\n' +
+          '- Fixed OAuth proxy token exchange to preserve verified upstream identity claims in the resulting access token\'s session state. [PR #3750]\n' +
           '- Corrected OpenAPI-to-JSON Schema conversion for nullable fields by including null in enum constraints, aligning generated tool input schemas with OpenAPI 3.0 nullable behavior. [PR #3768]\n\n' +
           'Tech Stack: FastAPI, Pydantic, OAuth2/JWT' +
           '</pre>'
