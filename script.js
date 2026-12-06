@@ -139,7 +139,7 @@
   }
 
   var commands = [
-    'help', 'welcome', 'about', 'experience', 'projects', 'contributions', 'skills',
+    'help', 'welcome', 'intro', 'about', 'experience', 'projects', 'contributions', 'skills',
     'certifications', 'por', 'awards', 'contact', 'socials',
     'education', 'resume', 'clear'
   ];
@@ -174,6 +174,7 @@
           '<pre>' +
           'Available commands:\n\n' +
           'welcome          Show the portfolio welcome message\n' +
+          'intro            Show the hero introduction and rotating roles\n' +
           'about            About me\n' +
           'experience       Work experience\n' +
           'projects         Featured projects\n' +
@@ -188,6 +189,18 @@
           'resume           Open resume\n' +
           'clear            Clear terminal\n' +
           'help             Show this list\n' +
+          '</pre>'
+        );
+        break;
+
+      case 'intro':
+        addResponse(
+          '<pre>' +
+          'Hello, I\'m Venkata Dhanush Kakarlamudi\n' +
+          'Backend & Systems Software Engineer focused on distributed architectures, APIs, and data-intensive applications.\n' +
+          'Python & FastAPI Engineer\n' +
+          'Distributed Systems Engineer\n' +
+          'Open Source Contributor @ Prefect FastMCP' +
           '</pre>'
         );
         break;
