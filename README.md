@@ -15,8 +15,6 @@ Backend & Systems Software Engineer focused on distributed architectures, APIs, 
 - **Medium:** https://medium.com/@kvdhanush06
 - **Stack Overflow:** https://stackoverflow.com/users/30895562/venkata-dhanush-kakarlamudi
 
-[![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@kvdhanush06) [![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-F58025?logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/30895562/venkata-dhanush-kakarlamudi)
-
 ## Highlights
 
 - **GATE 2026 CS Qualified** — Computer Science & Information Technology
