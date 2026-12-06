@@ -7,7 +7,7 @@
   <!-- Primary SEO -->
   <title>Venkata Dhanush Kakarlamudi — Software Engineering Portfolio</title>
   <meta name="description" content="Portfolio of Venkata Dhanush Kakarlamudi — Software Engineer specializing in backend systems, distributed architectures, high-throughput APIs, and database performance optimization. GATE 2026 CS Qualified.">
-  <meta name="keywords" content="Venkata Dhanush, Dhanush K, allkvd, kvdhanush, Software Engineer, Backend Engineer, FastAPI, Python, PostgreSQL, Redis, RabbitMQ, Distributed Systems, Prefect FastMCP, GATE 2026, VIT-AP, India">
+  <meta name="keywords" content="Venkata Dhanush, Dhanush K, allkvd, kvdhanush, Software Engineer, Backend Engineer, FastAPI, Python, PostgreSQL, Redis, RabbitMQ, BullMQ, Supabase, AWS, OCI, Docker, Nginx, Distributed Systems, Prefect FastMCP, GATE 2026, VIT-AP, India">
   <meta name="author" content="Venkata Dhanush Kakarlamudi">
   <meta name="robots" content="index, follow">
 
@@ -106,7 +106,7 @@
           <span id="typedRole" class="hero-typed"></span>
           <span class="hero-cursor">|</span>
         </div>
-        <p class="hero-tagline">Architecting backend services, high-throughput data pipelines, asynchronous queues, and database optimizations.</p>
+          <p class="hero-tagline">Backend &amp; Systems Software Engineer focused on distributed architectures, APIs, and data-intensive applications.</p>
         <div class="hero-actions">
           <a href="https://drive.google.com/file/d/1NCT6ZCa_HfxCdScqI-1Q2yA6y2c7O-qA/view?usp=sharing" target="_blank" rel="noopener" class="btn-api">
             <span class="btn-method">GET</span>
@@ -118,15 +118,7 @@
 
       <div class="hero-right">
         <h2 class="about-heading">About Me</h2>
-        <p>
-          I am a Software Engineer specializing in backend systems, distributed architectures, and data-intensive applications. My engineering focus centers on designing fault-tolerant asynchronous microservices, reducing database query lookup complexity from O(N) scans to O(log N) seeks, implementing multi-layer caching, and building background message queue workflows.
-        </p>
-        <p>
-          I actively contribute to open-source developer tooling—including merged pull requests in Prefect's FastMCP framework (25k+ ⭐)—patching asynchronous lifecycle state leaks, thread-safe identity claim propagation, and schema conversion models.
-        </p>
-        <p>
-          <strong>GATE 2026 CS Qualified</strong> | Ex-Software Engineer Intern @ StudyCubs &amp; AK Capital Advisors.
-        </p>
+        <p>I focus on backend systems, distributed architectures, APIs, and data-intensive applications. I am a former Software Engineer Intern at StudyCubs and AK Capital Advisors, a contributor to Prefect FastMCP, and a Smart India Hackathon 2023 National Round Qualifier.</p>
       </div>
     </div>
   </section>
@@ -181,11 +173,11 @@ Type 'help' to see available commands.</pre>
             </div>
             <ul class="timeline-details">
               <li>Architected a high-throughput data platform for <strong>5K+ users</strong>, offloading real-time webhooks and <strong>180-day</strong> batch syncs via RabbitMQ across <strong>6 parallel data streams</strong>.</li>
-              <li>Reduced database lookup complexity from O(N) table scans to O(log N) index seeks using a composite B-tree index on user and date fields for atomic upserts.</li>
-              <li>Engineered fault-tolerant ingestion pipelines via <strong>500-item chunked</strong> bulk upserts and nested transactions to isolate data failures and prevent complete batch rollbacks.</li>
+              <li>Reduced database lookup complexity from <strong>O(N) table scans to O(log N) index seeks</strong> using a composite B-tree index on user and date fields for atomic upserts.</li>
+              <li>Engineered fault-tolerant ingestion pipelines via <strong>500-item chunked bulk upserts</strong> and nested transactions to isolate data failures and prevent batch rollbacks.</li>
             </ul>
             <div class="tech-tags">
-              <span>FastAPI</span><span>PostgreSQL</span><span>RabbitMQ</span><span>SQLAlchemy</span><span>Alembic</span><span>Composite B-Tree</span><span>Bulk Upserts</span>
+              <span>FastAPI</span><span>PostgreSQL</span><span>RabbitMQ</span><span>SQLAlchemy</span><span>Alembic</span><span>JSONB</span>
             </div>
           </div>
         </div>
@@ -202,9 +194,9 @@ Type 'help' to see available commands.</pre>
               <span class="timeline-location">Remote — Pune, Maharashtra, India</span>
             </div>
             <ul class="timeline-details">
-              <li>Designed <strong>30+ credit and loan workflow REST APIs</strong>, implementing strict financial domain validation using Pydantic schemas and OAuth2/JWT token authentication dependencies.</li>
-              <li>Executed <strong>9 database schema migrations</strong> across <strong>15 relational tables</strong> and <strong>2 database views</strong> using Alembic, enforcing data integrity via explicit foreign keys and unique constraints.</li>
-              <li>Standardized API error semantics by deploying a centralized error catalog with explicit transactional rollbacks to preserve database state during failures.</li>
+              <li>Designed <strong>30+ credit and loan REST APIs</strong>, implementing strict domain validation via Pydantic schemas and OAuth2/JWT token authentication dependencies.</li>
+              <li>Executed <strong>9 database schema migrations</strong> across <strong>15 relational tables</strong> and <strong>2 views</strong> using Alembic, enforcing strict data integrity via explicit foreign keys and unique constraints.</li>
+              <li>Standardized API error handling by deploying a centralized error catalog with explicit transactional rollbacks to preserve database state during failures.</li>
             </ul>
             <div class="tech-tags">
               <span>FastAPI</span><span>PostgreSQL</span><span>SQLAlchemy</span><span>Alembic</span><span>Supabase</span><span>OAuth2/JWT</span><span>Pydantic</span>
@@ -276,7 +268,7 @@ Type 'help' to see available commands.</pre>
           <p class="project-type">[Distributed Retrieval &amp; Streaming Platform]: Coordinates external services and processes queue-backed jobs for search and generation.</p>
           <ul class="project-details">
             <li>Architected a distributed retrieval platform coordinating <strong>5 external services</strong> and queue-backed workers processing <strong>14 concurrent jobs</strong> with retries and fault-tolerant recovery across search, retrieval, and LLM generation stages.</li>
-            <li>Reduced redundant retrieval workloads through multi-layer Redis caching (<strong>1-hour</strong> query TTL, <strong>24-hour</strong> content TTL), while implementing query rewriting, response streaming, citation validation, and multi-turn AI workflows.</li>
+            <li>Reduced redundant retrieval workloads through multi-layer Redis caching (<strong>1-hour query TTL</strong>, <strong>24-hour content TTL</strong>), while implementing query rewriting, response streaming, citation validation, and multi-turn AI workflows.</li>
           </ul>
           <div class="tech-tags">
             <span>TypeScript</span><span>Node.js</span><span>Express.js</span><span>Redis</span><span>BullMQ</span><span>PostgreSQL</span><span>Supabase</span><span>React</span><span>Docker</span><span>Nginx</span>
@@ -304,7 +296,7 @@ Type 'help' to see available commands.</pre>
           <p class="project-type">[Fault-Tolerant Workflow Automation Platform]: Monolithic controller interfacing safely with external service APIs.</p>
           <ul class="project-details">
             <li>Integrated <strong>4 external service APIs</strong> into a monolithic controller layer, enforcing explicit <strong>5-second timeout boundaries</strong> and structured fallback schemas.</li>
-            <li>Built a secure application utilizing a <strong>3-layer input validation pipeline</strong> coupled with a dictionary-configured framework for structured logging.</li>
+            <li>Built a secure, server-side rendered application utilizing a <strong>3-layer input validation pipeline</strong> coupled with a dictionary-configured framework for structured logging.</li>
           </ul>
           <div class="tech-tags">
             <span>Django</span><span>Python</span><span>Requests</span><span>PostgreSQL</span>
@@ -332,7 +324,7 @@ Type 'help' to see available commands.</pre>
           <p class="project-type">[Distributed Feed Optimization Engine &amp; Session Service]: Backend feed engine engineered to eliminate relational round-trips.</p>
           <ul class="project-details">
             <li>Developed a secure session-based authentication pipeline with JWT handling, implementing server-side request validation layers to protect database entities from malformed payloads.</li>
-            <li>Reduced feed query complexity from O(N) relational round-trips to O(1) single-query execution using explicit relationship prefetching and database annotations.</li>
+            <li>Reduced feed query complexity from <strong>O(N) relational round-trips to O(1) single-query execution</strong> using relationship prefetching and database annotations.</li>
           </ul>
           <div class="tech-tags">
             <span>Django</span><span>Python</span><span>PostgreSQL</span><span>REST APIs</span><span>ORM Prefetching</span><span>JWT</span>
@@ -422,9 +414,9 @@ Type 'help' to see available commands.</pre>
               <span class="timeline-location">Amaravati, Andhra Pradesh, India</span>
             </div>
             <ul class="timeline-details">
-              <li>Led a 12-member engineering team building real-time computer vision and deep learning systems.</li>
-              <li>Developed GAN-based sketch-to-image architectures and real-time CV pipelines with optimized training workflows.</li>
-              <li>Mentored members on debugging, model optimization, and engineering implementation practices.</li>
+              <li>Led a 12-member team developing computer vision and deep learning systems.</li>
+              <li>Guided development of GAN-based sketch-to-image models and real-time computer vision pipelines, including training workflow improvements.</li>
+              <li>Mentored team members in debugging, model optimization, and engineering practices.</li>
             </ul>
             <div class="tech-tags">
               <span>Python</span><span>TensorFlow</span><span>OpenCV</span><span>Generative AI</span><span>Git</span>
@@ -444,8 +436,8 @@ Type 'help' to see available commands.</pre>
               <span class="timeline-location">Amaravati, Andhra Pradesh, India</span>
             </div>
             <ul class="timeline-details">
-              <li>Built real-time computer vision pipelines using OpenCV and PyTorch with optimized inference workflows.</li>
-              <li>Improved model performance through tuning of training processes and optimization techniques.</li>
+              <li>Implemented real-time computer vision pipelines with OpenCV and PyTorch, with attention to inference workflow efficiency.</li>
+              <li>Tuned training processes and applied model optimization techniques.</li>
             </ul>
             <div class="tech-tags">
               <span>Python</span><span>PyTorch</span><span>OpenCV</span><span>MediaPipe</span><span>NumPy</span><span>Git</span>
@@ -465,8 +457,8 @@ Type 'help' to see available commands.</pre>
               <span class="timeline-location">Amaravati, Andhra Pradesh, India</span>
             </div>
             <ul class="timeline-details">
-              <li>Developed data preprocessing and feature engineering pipelines to improve dataset consistency.</li>
-              <li>Performed model benchmarking and evaluation using Scikit-Learn for reliable performance comparison.</li>
+              <li>Prepared data preprocessing and feature engineering pipelines to support consistent datasets.</li>
+              <li>Benchmarked and evaluated models with Scikit-Learn for comparative performance analysis.</li>
             </ul>
             <div class="tech-tags">
               <span>Python</span><span>Scikit-Learn</span><span>Pandas</span><span>Matplotlib</span><span>Jupyter</span><span>Git</span>
@@ -485,17 +477,15 @@ Type 'help' to see available commands.</pre>
         <div class="award-item">
           <strong>GATE 2026 Qualified – Computer Science &amp; IT</strong>
           <span class="award-issuer">Issued by Indian Institute of Technology, Guwahati · March 2026</span>
-          <ul class="timeline-details">
-            <li>Qualified Graduate Aptitude Test in Engineering (GATE) 2026 in Computer Science and Information Technology.</li>
-          </ul>
+          <ul class="timeline-details"><li>Qualified GATE 2026 in Computer Science and Information Technology.</li></ul>
         </div>
 
         <div class="award-item">
           <strong>Smart India Hackathon 2025 – National Round Qualifier</strong>
           <span class="award-issuer">Issued by Ministry of Education / VIT-AP · September 2025</span>
           <ul class="timeline-details">
-            <li>Selected as National Round Qualifier in Smart India Hackathon 2025.</li>
-            <li>Contributed to development of an AI-based agricultural platform delivering localized crop insights.</li>
+            <li>Qualified for the National Round of Smart India Hackathon 2025.</li>
+            <li>Contributed to an AI-based agricultural platform providing localized crop insights.</li>
           </ul>
         </div>
 
@@ -503,8 +493,8 @@ Type 'help' to see available commands.</pre>
           <strong>Smart India Hackathon 2023 – National Round Qualifier (Team Leader)</strong>
           <span class="award-issuer">Issued by Ministry of Education · September 2023</span>
           <ul class="timeline-details">
-            <li>Selected as National Round Qualifier in Smart India Hackathon 2023.</li>
-            <li>Led a team to build a time-series weather forecasting system with a 7-day prediction horizon.</li>
+            <li>Qualified for the National Round of Smart India Hackathon 2023 as team leader.</li>
+            <li>Led a team building a time-series weather forecasting system with a 7-day prediction horizon.</li>
           </ul>
         </div>
     </div>
@@ -556,23 +546,15 @@ Type 'help' to see available commands.</pre>
           <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
           <span>YouTube</span>
         </a>
+        <a href="https://stackoverflow.com/users/30895562/venkata-dhanush-kakarlamudi" target="_blank" rel="noopener" class="contact-item"><span>Stack Overflow</span></a>
+        <a href="https://medium.com/@kvdhanush06" target="_blank" rel="noopener" class="contact-item"><span>Medium</span></a>
       </div>
     </div>
   </section>
 
   <footer>
     <div class="container">
-      <p><strong>Venkata Dhanush Kakarlamudi</strong> · Software Engineering Portfolio</p>
-      <p>
-        <a href="https://allkvd.dev/">AllKVD</a> ·
-        <a href="https://github.com/kvdhanush06">GitHub</a> ·
-        <a href="https://www.linkedin.com/in/venkata-dhanush-k/">LinkedIn</a> ·
-        <a href="https://x.com/kvdhanush06">X</a> ·
-        <a href="https://medium.com/@kvdhanush06">Medium</a> ·
-        <a href="https://stackoverflow.com/users/30895562/venkata-dhanush-kakarlamudi">Stack Overflow</a> ·
-        <a href="https://www.youtube.com/@kvdhanush0608/videos">YouTube</a>
-      </p>
-      <p><a href="https://drive.google.com/file/d/1NCT6ZCa_HfxCdScqI-1Q2yA6y2c7O-qA/view">Resume</a> · <a href="mailto:kvdhanush06@gmail.com">kvdhanush06@gmail.com</a></p>
+      <p><strong>Venkata Dhanush Kakarlamudi</strong> · Software Engineering Portfolio · <a href="https://allkvd.dev/">AllKVD</a></p>
     </div>
   </footer>
 

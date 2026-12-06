@@ -194,12 +194,12 @@
       case 'about':
         addResponse(
           '<pre>' +
-          'I am a Software Engineer specializing in backend systems, distributed architectures, and data-intensive applications. My work focuses on designing fault-tolerant services, optimizing database query paths, and building scalable APIs that handle real-world concurrency.\n\n' +
+          'Backend & Systems Software Engineer focused on distributed architectures, APIs, and data-intensive applications. Former Software Engineer Intern at StudyCubs and AK Capital Advisors; Prefect FastMCP contributor; Smart India Hackathon 2023 National Round Qualifier.\n\n' +
           'Highlights:\n' +
           '• GATE 2026 Qualified (Computer Science & Information Technology)\n' +
           '• Ex-Software Engineer Intern @ StudyCubs & AK Capital Advisors\n' +
           '• Open Source Contributor @ Prefect FastMCP (25k+ Stars on GitHub)\n' +
-          '• Smart India Hackathon 2025 National Round Qualifier' +
+          '• Smart India Hackathon 2023 National Round Qualifier (Team Leader)' +
           '</pre>'
         );
         break;
@@ -211,13 +211,13 @@
           'December 2025 - January 2026 | Remote — Pune, MH\n' +
           '- Architected a high-throughput data platform for 5K+ users, offloading real-time webhooks and 180-day batch syncs via RabbitMQ across 6 parallel data streams.\n' +
           '- Reduced database lookup complexity from O(N) table scans to O(log N) index seeks using a composite B-tree index on user and date fields for atomic upserts.\n' +
-          '- Engineered fault-tolerant ingestion pipelines via 500-item chunked bulk upserts and nested transactions to isolate data failures and prevent complete batch rollbacks.\n\n' +
+          '- Engineered fault-tolerant ingestion pipelines via 500-item chunked bulk upserts and nested transactions to isolate data failures and prevent batch rollbacks.\n\n' +
           'Tech Stack: FastAPI, PostgreSQL, RabbitMQ, SQLAlchemy, Alembic\n\n\n' +
           'Software Engineer Intern — <a href="https://www.linkedin.com/company/ak-capital-advisors/" target="_blank" rel="noopener">AK Capital Advisors</a>\n' +
           'June 2025 - August 2025 | Remote — Pune, MH\n' +
-          '- Designed 30+ credit and loan workflow REST APIs, implementing strict financial domain validation using Pydantic schemas and OAuth2/JWT token authentication dependencies.\n' +
+          '- Designed 30+ credit and loan REST APIs, implementing strict domain validation via Pydantic schemas and OAuth2/JWT token authentication dependencies.\n' +
           '- Executed 9 database schema migrations across 15 relational tables and 2 views using Alembic, enforcing strict data integrity via explicit foreign keys and unique constraints.\n' +
-          '- Standardized API error semantics by deploying a centralized error catalog with explicit transactional rollbacks to preserve database state during failures.\n\n' +
+          '- Standardized API error handling by deploying a centralized error catalog with explicit transactional rollbacks to preserve database state during failures.\n\n' +
           'Tech Stack: FastAPI, PostgreSQL, SQLAlchemy, Alembic, Supabase' +
           '</pre>'
         );
@@ -234,7 +234,7 @@
           'EduToolsHub — Fault-Tolerant Workflow Automation Platform\n' +
           'Links: <a href="https://github.com/kvdhanush06/EduToolsHub" target="_blank" rel="noopener">GitHub</a> | <a href="https://youtu.be/Fe0io0Mu53A" target="_blank" rel="noopener">Video Demo</a> | <a href="https://edutoolshub.onrender.com/" target="_blank" rel="noopener">Live Site</a>\n' +
           '- Integrated 4 external service APIs into a monolithic controller layer, enforcing explicit 5-second timeout boundaries and structured fallback schemas.\n' +
-          '- Built a secure application utilizing a 3-layer input validation pipeline coupled with a dictionary-configured framework for structured logging.\n\n' +
+          '- Built a server-rendered Django application with input validation and configured application logging.\n\n' +
           'Tech Stack: Django, Python, Requests, PostgreSQL\n\n\n' +
           'SociaSphere — Distributed Feed Optimization Engine & Session Service\n' +
           'Links: <a href="https://github.com/kvdhanush06/SociaSphere" target="_blank" rel="noopener">GitHub</a> | <a href="https://youtu.be/pIHj1mT5XzU" target="_blank" rel="noopener">Video Demo</a> | <a href="https://sociasphere.onrender.com/" target="_blank" rel="noopener">Live Site</a>\n' +
@@ -292,19 +292,19 @@
           'Co-Lead, Deep Learning & Computer Vision Team\n' +
           'Club: <a href="https://www.linkedin.com/company/machinelearningclubvitap/" target="_blank" rel="noopener">The Machine Learning Club VIT-AP</a>\n' +
           'Timeline: August 2025 – July 2026\n' +
-          '- Led a 12-member engineering team building computer vision and deep learning systems.\n' +
-          '- Developed GAN-based sketch-to-image systems and real-time CV pipelines with optimized training workflows.\n' +
-          '- Mentored members on debugging, model optimization, and engineering practices.\n\n\n' +
+          '- Led a 12-member team developing computer vision and deep learning systems.\n' +
+          '- Guided development of GAN-based sketch-to-image models and real-time computer vision pipelines, including training workflow improvements.\n' +
+          '- Mentored team members in debugging, model optimization, and engineering practices.\n\n\n' +
           'Member, Deep Learning Team\n' +
           'Club: <a href="https://www.linkedin.com/company/machinelearningclubvitap/" target="_blank" rel="noopener">The Machine Learning Club VIT-AP</a>\n' +
           'Timeline: September 2024 – August 2025\n' +
-          '- Built real-time computer vision pipeline using OpenCV and PyTorch with optimized inference workflows.\n' +
-          '- Improved model performance through tuning of training processes and optimization techniques.\n\n\n' +
+          '- Implemented real-time computer vision pipelines with OpenCV and PyTorch, with attention to inference workflow efficiency.\n' +
+          '- Tuned training processes and applied model optimization techniques.\n\n\n' +
           'Member, Research Team\n' +
           'Club: <a href="https://www.linkedin.com/company/machinelearningclubvitap/" target="_blank" rel="noopener">The Machine Learning Club VIT-AP</a>\n' +
           'Timeline: October 2023 – September 2024\n' +
-          '- Developed data preprocessing and feature engineering pipelines to improve dataset consistency.\n' +
-          '- Performed model benchmarking and evaluation using Scikit-Learn for reliable performance comparison.' +
+          '- Prepared data preprocessing and feature engineering pipelines to support consistent datasets.\n' +
+          '- Benchmarked and evaluated models with Scikit-Learn for comparative performance analysis.' +
           '</pre>'
         );
         break;
@@ -353,7 +353,9 @@
           '<pre>' +
           'GitHub: <a href="https://github.com/kvdhanush06" target="_blank" rel="noopener">github.com/kvdhanush06</a>\n' +
           'YouTube: <a href="https://www.youtube.com/@kvdhanush0608" target="_blank" rel="noopener">youtube.com/kvdhanush06</a>\n' +
-          'X: <a href="https://x.com/kvdhanush06" target="_blank" rel="noopener">x.com/kvdhanush06</a>' +
+          'X: <a href="https://x.com/kvdhanush06" target="_blank" rel="noopener">x.com/kvdhanush06</a>\n' +
+          'Medium: <a href="https://medium.com/@kvdhanush06" target="_blank" rel="noopener">medium.com/@kvdhanush06</a>\n' +
+          'Stack Overflow: <a href="https://stackoverflow.com/users/30895562/venkata-dhanush-kakarlamudi" target="_blank" rel="noopener">Stack Overflow profile</a>' +
           '</pre>'
         );
         break;

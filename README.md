@@ -1,90 +1,131 @@
-# Developer Portfolio — Venkata Dhanush Kakarlamudi
+# Hi, I'm Venkata Dhanush Kakarlamudi
 
-Source code for the personal software engineering portfolio hosted at **https://portfolio.allkvd.dev/**.
-
-The portfolio presents **Venkata Dhanush Kakarlamudi**'s engineering work across backend systems, distributed architectures, high-throughput data pipelines, database query optimization, open-source contributions, and asynchronous worker systems.
+Backend & Systems Software Engineer focused on distributed architectures, APIs, and data-intensive applications; former Software Engineer Intern at StudyCubs and AK Capital Advisors, and a **Smart India Hackathon 2023 National Round Qualifier**.
 
 ## Official Links
 
-- **Portfolio:** https://portfolio.allkvd.dev/
 - **Personal Hub:** https://allkvd.dev/
+- **Portfolio:** https://portfolio.allkvd.dev/
 - **Resume:** https://drive.google.com/file/d/1NCT6ZCa_HfxCdScqI-1Q2yA6y2c7O-qA/view
 - **GitHub:** https://github.com/kvdhanush06
 - **LinkedIn:** https://www.linkedin.com/in/venkata-dhanush-k/
 - **X:** https://x.com/kvdhanush06
+- **YouTube:** https://www.youtube.com/@kvdhanush0608
 - **Medium:** https://medium.com/@kvdhanush06
 - **Stack Overflow:** https://stackoverflow.com/users/30895562/venkata-dhanush-kakarlamudi
-- **YouTube:** https://www.youtube.com/@kvdhanush0608/videos
 
 ## Key Highlights
 
-- **GATE 2026 CS Qualified** — Computer Science & Information Technology
-- **Software Engineer Intern** experience at StudyCubs & AK Capital Advisors
-- **Open Source Contributor** to PrefectHQ FastMCP
+- **GATE 2026 Qualified** — Computer Science and Information Technology
+- Former **Software Engineer Intern** at StudyCubs and AK Capital Advisors
+- **Prefect FastMCP** contributor with three merged pull requests
 - **Smart India Hackathon 2025** — National Round Qualifier
+- **Smart India Hackathon 2023** — National Round Qualifier (Team Leader)
+
+## Technical Skills
+
+- **Languages:** Python, JavaScript, TypeScript, SQL, Java, C/C++
+- **Frameworks & Libraries:** FastAPI, Express.js, Django, React, SQLAlchemy, Alembic, Pydantic
+- **Databases & Messaging:** PostgreSQL, Redis, RabbitMQ, BullMQ, Supabase
+- **Cloud & Infrastructure:** Amazon Web Services (AWS), Oracle Cloud Infrastructure (OCI), Docker, Nginx
+- **Tools:** Git, GitHub, Postman
 
 ## Work Experience
 
 ### Software Engineer Intern — StudyCubs *(Dec 2025 – Jan 2026)*
-- Architected a high-throughput data platform for **5K+ users**, offloading real-time webhooks and **180-day batch syncs** via RabbitMQ across **6 parallel worker streams**.
-- Reduced database lookup complexity from $O(N)$ table scans to $O(\log N)$ index seeks using a composite B-tree index on user and date fields for atomic upserts.
-- Engineered fault-tolerant ingestion pipelines via **500-item chunked bulk upserts** and nested transactions to isolate data failures and prevent full batch rollbacks.
+
+- Architected a high-throughput data platform for **5K+ users**, offloading real-time webhooks and **180-day** batch syncs via RabbitMQ across **6 parallel data streams**.
+- Reduced database lookup complexity from **O(N) table scans to O(log N) index seeks** using a composite B-tree index on user and date fields for atomic upserts.
+- Engineered fault-tolerant ingestion pipelines via **500-item chunked bulk upserts** and nested transactions to isolate data failures and prevent batch rollbacks.
+- **Tech Stack:** FastAPI, PostgreSQL, RabbitMQ, SQLAlchemy, Alembic
 
 ### Software Engineer Intern — AK Capital Advisors *(Jun 2025 – Aug 2025)*
-- Designed **30+ credit and loan REST APIs**, implementing strict financial domain validation via Pydantic schemas and OAuth2/JWT token authentication dependencies.
-- Executed **9 database schema migrations** across **15 relational tables** and **2 views** using Alembic, maintaining strict data integrity via foreign keys and unique constraints.
-- Standardized API error semantics by deploying a centralized error catalog with explicit transactional rollbacks to preserve database state during failures.
+
+- Designed **30+ credit and loan REST APIs**, implementing strict domain validation via Pydantic schemas and OAuth2/JWT token authentication dependencies.
+- Executed **9 database schema migrations** across **15 relational tables** and **2 views** using Alembic, enforcing strict data integrity via explicit foreign keys and unique constraints.
+- Standardized API error handling by deploying a centralized error catalog with explicit transactional rollbacks to preserve database state during failures.
+- **Tech Stack:** FastAPI, PostgreSQL, SQLAlchemy, Alembic, Supabase
 
 ## Open Source Contributions
 
-### Prefect — FastMCP
-- **PR #3736** — Patched an asynchronous lifecycle state leak by dynamically provisioning a fresh session manager per runtime cycle.
-- **PR #3750** — Hardened token validation pipelines using thread-safe deep-copy model replication for identity-claim propagation.
-- **PR #3768** — Resolved an OpenAPI-to-JSON Schema nullable/enum mismatch affecting autogenerated clients.
+### Prefect FastMCP
+
+- **[PR #3736](https://github.com/PrefectHQ/fastmcp/pull/3736)** — Patched an asynchronous lifecycle state leak by dynamically provisioning a fresh session manager per runtime cycle, eliminating thread task-group failures in multi-run test suites.
+- **[PR #3750](https://github.com/PrefectHQ/fastmcp/pull/3750)** — Hardened token validation pipelines using thread-safe deep-copy model replication to propagate upstream identity claims across service boundaries without cross-request state pollution.
+- **[PR #3768](https://github.com/PrefectHQ/fastmcp/pull/3768)** — Resolved an OpenAPI-to-JSON Schema mismatch by intercepting nullable flags and injecting null parameters into enum constraints, protecting autogenerated client SDKs from runtime errors.
+- **Tech Stack:** FastAPI, Pydantic, OAuth2/JWT
 
 ## Featured Projects
 
-### CogniitSearch — *Distributed Retrieval-Augmented Search Platform*
-Distributed AI search platform combining web retrieval, queue-backed workers, Redis caching, citation validation, and streamed responses.
+### CogniitSearch — Distributed Retrieval-Augmented Search Platform
 
-- Live: https://cogniitsearch.allkvd.dev/
-- Repository: https://github.com/kvdhanush06/CogniitSearch
+- Architected a distributed retrieval platform coordinating **5 external services** and queue-backed workers processing **14 concurrent jobs** with retries and fault-tolerant recovery across search, retrieval, and LLM generation stages.
+- Reduced redundant retrieval workloads through multi-layer Redis caching (**1-hour query TTL**, **24-hour content TTL**), while implementing query rewriting, response streaming, citation validation, and multi-turn AI workflows.
+- **Tech Stack:** TypeScript, Node.js, Express.js, Redis, BullMQ, PostgreSQL, Supabase, React, Docker, Nginx
+- **[Live Demo](https://cogniitsearch.allkvd.dev/)** · **[Repository](https://github.com/kvdhanush06/CogniitSearch)**
 
-### EduToolsHub — *Educational Productivity & Workflow Platform*
-Django application combining study management, learning-resource discovery, utility tools, and workflow automation.
+### EduToolsHub — Fault-Tolerant Workflow Automation Platform
 
-- Live: https://edutoolshub.onrender.com/
-- Repository: https://github.com/kvdhanush06/EduToolsHub
+- Integrated **4 external service APIs** into a monolithic controller layer, enforcing explicit **5-second timeout boundaries** and structured fallback schemas.
+- Built a secure, server-side rendered application utilizing a **3-layer input validation pipeline** coupled with a dictionary-configured framework for structured logging.
+- **Tech Stack:** Django, Python, Requests
+- **[Live Demo](https://edutoolshub.onrender.com/)** · **[Repository](https://github.com/kvdhanush06/EduToolsHub)**
 
-### SociaSphere — *Social Networking & Feed Platform*
-Django social platform exploring authentication, profiles, posts, relationships, discovery, and database-optimized feeds.
+### SociaSphere — Distributed Feed Optimization Engine & Session Service
 
-- Live: https://sociasphere.onrender.com/
-- Repository: https://github.com/kvdhanush06/SociaSphere
+- Developed a secure session-based authentication pipeline with JWT handling and server-side request validation to protect database entities from malformed payloads.
+- Reduced feed query complexity from **O(N) relational round-trips to O(1) single-query execution** using relationship prefetching and database annotations.
+- **Tech Stack:** Django, Python, PostgreSQL, REST APIs, JWT
+- **[Live Site](https://sociasphere.onrender.com/)** · **[Demo](https://youtu.be/pIHj1mT5XzU)** · **[Repository](https://github.com/kvdhanush06/SociaSphere)**
 
-### TermsGuard — *AI Terms of Service & Privacy Policy Analyzer*
-Browser extension and web analyzer for simplifying legal agreements, extracting important clauses, and surfacing actionable risk insights.
+### TermsGuard — AI Terms of Service & Privacy Policy Analyzer
 
-- Live: https://termsguard.allkvd.dev/
-- Repository: https://github.com/kvdhanush06/TermsGuard
+- Built a consent-driven browser extension and local URL analyzer for reviewing Terms of Service and Privacy Policies, with local analysis and an optional hosted AI provider.
+- Generates plain-language summaries, clause categories, evidence quotes, and comparisons across saved policy versions.
+- **[Live Site](https://termsguard.allkvd.dev/)** · **[Repository](https://github.com/kvdhanush06/TermsGuard)**
 
-### AI Tools Directory — *AI Tool Discovery Platform*
-Searchable directory for discovering AI applications by category, use case, pricing, and practical guides.
+### AI Tools Directory — Searchable AI Tools Directory
 
-- Live: https://aitoolsdirectory.allkvd.dev/
-- Repository: https://github.com/kvdhanush06/ai-tools-directory
+- Built a searchable static directory for discovering AI tools by category, audience, and use case, with comparison, alternatives, and practical guide pages.
+- Added structured metadata, sitemap, `robots.txt`, and `llms.txt` for search and machine-readable discovery.
+- **[Live Site](https://aitoolsdirectory.allkvd.dev/)** · **[Repository](https://github.com/kvdhanush06/ai-tools-directory)**
 
-## Technical Stack
+### Droply — Browser-Based Peer-to-Peer File Transfer
 
-- **Languages:** Python, TypeScript, JavaScript, SQL, Java, C/C++
-- **Frameworks & Libraries:** FastAPI, Express.js, Django, React, SQLAlchemy, Alembic, Pydantic
-- **Databases & Messaging:** PostgreSQL, Redis, RabbitMQ, BullMQ, Supabase
-- **Cloud & Infrastructure:** AWS, OCI, Docker, Nginx, Git, GitHub Actions, Postman
+- Built a browser-based transfer tool for files, folders, and text over WebRTC DataChannels; the signaling server coordinates connections without handling file payloads.
+- Added receiver consent, optional password-protected transfers, transfer resume, and file integrity verification.
+- **Tech Stack:** React, TypeScript, Node.js, WebSocket, WebRTC, Vite, Docker
+- **[Live Site](https://droply.allkvd.dev/)** · **[Repository](https://github.com/kvdhanush06/Droply)**
 
-## Identity
+## Certifications
 
-The canonical personal identity associated with this portfolio is **Venkata Dhanush Kakarlamudi**, also known as **Venkata Dhanush**, **Dhanush K**, **AllKVD**, **kvdhanush**, and **kvdhanush06**. The canonical personal hub is **https://allkvd.dev/**.
+- Oracle — Oracle Cloud Infrastructure 2025 Certified Generative AI Professional
+- NVIDIA — Building LLM Applications With Prompt Engineering
 
----
+## Positions of Responsibility
 
-Created and maintained by **Venkata Dhanush Kakarlamudi** · **AllKVD**
+### Co-Lead, Deep Learning & Computer Vision Team — The Machine Learning Club VIT-AP *(Aug 2025 – Jul 2026)*
+
+- Led a 12-member team developing computer vision and deep learning systems.
+- Guided development of GAN-based sketch-to-image models and real-time computer vision pipelines, including training workflow improvements.
+- Mentored team members in debugging, model optimization, and engineering practices.
+
+### Member, Deep Learning Team — The Machine Learning Club VIT-AP *(Sep 2024 – Aug 2025)*
+
+- Implemented real-time computer vision pipelines with OpenCV and PyTorch, with attention to inference workflow efficiency.
+- Tuned training processes and applied model optimization techniques.
+
+### Member, Research Team — The Machine Learning Club VIT-AP *(Oct 2023 – Sep 2024)*
+
+- Prepared data preprocessing and feature engineering pipelines to support consistent datasets.
+- Benchmarked and evaluated models with Scikit-Learn for comparative performance analysis.
+
+## Honors & Awards
+
+- **GATE 2026 Qualified — Computer Science and Information Technology**, Indian Institute of Technology Guwahati (Mar 2026).
+- **Smart India Hackathon 2025 — National Round Qualifier**; contributed to an AI-based agricultural platform providing localized crop insights.
+- **Smart India Hackathon 2023 — National Round Qualifier (Team Leader)**; led a team building a time-series weather forecasting system with a 7-day prediction horizon.
+
+## Education
+
+**Bachelor of Technology in Computer Science and Engineering** — Vellore Institute of Technology (VIT-AP University), Andhra Pradesh *(2023–2027)* · CGPA: **8.47/10**
