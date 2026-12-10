@@ -243,20 +243,50 @@
           '<pre>' +
           'Featured Projects\n' +
           'CogniitSearch\n' +
-          '[Distributed Retrieval & Streaming Platform]: Coordinates external services and processes queue-backed jobs for search and generation.\n' +
-          '\nBuilt a retrieval platform with separate BullMQ queues and workers for search, crawling, and answer generation, with retry handling across the research workflow.\n' +
+          'Built a retrieval pipeline with 3 BullMQ workflow queues for search, crawling, and answer generation, with retry handling.\n' +
           'Implemented Redis caching with a 1-hour search TTL and 24-hour context TTL, alongside query rewriting, streamed answers, citation checks, and multi-turn research workflows.\n' +
-          'TypeScript\nNode.js\nExpress.js\nRedis\nBullMQ\nPostgreSQL\nSupabase\nReact\nDocker\nNginx\n' +
+          'Tech Stack: TypeScript, Node.js, Express.js, Redis, BullMQ, PostgreSQL, Supabase, React, Docker, Nginx\n' +
+          'Live: https://cogniitsearch.allkvd.dev/\n' +
+          'Repository: https://github.com/kvdhanush06/CogniitSearch\n' +
+          '\n' +
           'EduToolsHub\n' +
-          '[Fault-Tolerant Workflow Automation Platform]: Django application combining external service integrations with fallback handling.\n' +
-          '\nIntegrated 4 external service APIs into the Django application, using 5-second request timeouts and fallback results when providers fail.\n' +
+          'Integrated 4 external learning-resource providers with 5-second request timeouts and provider-isolated failure handling that preserves results from available sources.\n' +
           'Built a server-rendered Django application with input validation and configured application logging.\n' +
-          'Django\nPython\nRequests\n' +
+          'Tech Stack: Django, Python, Requests\n' +
+          'Live: https://edutoolshub.allkvd.dev/\n' +
+          'Alternate live: https://edutoolshub.onrender.com/\n' +
+          'Repository: https://github.com/kvdhanush06/EduToolsHub\n' +
+          'Demo: https://youtu.be/Fe0io0Mu53A\n' +
+          '\n' +
           'SociaSphere\n' +
-          '[Social Networking & Feed Platform]: Django application for social profiles, feeds, discovery, and real-time communication.\n' +
-          '\nBuilt a Django social platform with authenticated profiles, feeds, posts, messaging, communities, notifications, and moderation.\n' +
-          'Implemented cursor-paginated feeds and discovery, with real-time messaging and notifications through Django Channels.\n' +
-          'Django\nPython\nSQLite\nHTML/CSS\nPillow' +
+          'Built a Django social platform with authenticated profiles, feeds, posts, messaging, communities, notifications, and moderation.\n' +
+          'Implemented cursor-paginated feeds with 15 posts per page and real-time messaging and notifications through Django Channels.\n' +
+          'Tech Stack: Django, Python, SQLite, HTML/CSS, Pillow\n' +
+          'Live: https://sociasphere.allkvd.dev/\n' +
+          'Repository: https://github.com/kvdhanush06/SociaSphere\n' +
+          'Demo: https://youtu.be/pIHj1mT5XzU\n' +
+          '\n' +
+          'TermsGuard\n' +
+          'Built a consent-driven browser extension and local URL analyzer for reviewing Terms of Service and Privacy Policies, with local analysis and optional hosted AI.\n' +
+          'Added plain-language summaries, clause categories, evidence quotes, extraction-limit details, and saved-policy comparisons, with browser-local report history capped at 50 entries.\n' +
+          'Tech Stack: JavaScript, HTML, CSS, WebExtensions APIs, Node.js\n' +
+          'Live: https://termsguard.allkvd.dev/\n' +
+          'Repository: https://github.com/kvdhanush06/TermsGuard\n' +
+          '\n' +
+          'AI Tools Directory\n' +
+          'Built a searchable static directory for discovering AI tools by category, audience, and use case, with tool details, comparisons, alternatives, and practical guides.\n' +
+          'Added structured metadata, a sitemap, crawler directives, and claim-freshness information for search and machine-readable discovery.\n' +
+          'Tech Stack: Astro, TypeScript, JavaScript, HTML, CSS, Netlify\n' +
+          'Live: https://aitoolsdirectory.allkvd.dev/\n' +
+          'Repository: https://github.com/kvdhanush06/ai-tools-directory\n' +
+          '\n' +
+          'Droply\n' +
+          'Built a browser-based transfer tool for files, folders, and text using WebRTC DataChannels, with WebSocket signaling and configured TURN connectivity for networks that require a relay.\n' +
+          'Added receiver consent, optional password-protected encryption, 16 KiB chunks, supported reconnection recovery, and SHA-256 file-integrity verification.\n' +
+          'Tech Stack: React, TypeScript, Node.js, WebSocket, WebRTC, Vite, Docker\n' +
+          'Live: https://droply.allkvd.dev/\n' +
+          'Repository: https://github.com/kvdhanush06/Droply\n' +
+          '\n' +
           '</pre>'
         );
         break;

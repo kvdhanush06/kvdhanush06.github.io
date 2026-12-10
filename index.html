@@ -266,8 +266,8 @@ Type 'help' to see available commands.</pre>
           <h3 class="project-name">CogniitSearch</h3>
           <p class="project-type">[Distributed Retrieval &amp; Streaming Platform]: Coordinates external services and processes queue-backed jobs for search and generation.</p>
           <ul class="project-details">
-            <li>Built a retrieval platform with separate BullMQ queues and workers for search, crawling, and answer generation, with retry handling across the research workflow.</li>
-            <li>Implemented Redis caching with a <strong>1-hour search TTL</strong> and <strong>24-hour context TTL</strong>, alongside query rewriting, streamed answers, citation checks, and multi-turn research workflows.</li>
+            <li>Built a retrieval pipeline with 3 BullMQ workflow queues for search, crawling, and answer generation, with retry handling.</li>
+            <li>Implemented Redis caching with a 1-hour search TTL and 24-hour context TTL, alongside query rewriting, streamed answers, citation checks, and multi-turn research workflows.</li>
           </ul>
           <div class="tech-tags">
             <span>TypeScript</span><span>Node.js</span><span>Express.js</span><span>Redis</span><span>BullMQ</span><span>PostgreSQL</span><span>Supabase</span><span>React</span><span>Docker</span><span>Nginx</span>
@@ -286,7 +286,7 @@ Type 'help' to see available commands.</pre>
               <a href="https://youtu.be/Fe0io0Mu53A" target="_blank" rel="noopener" class="project-link" aria-label="Video Demo">
                 <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
               </a>
-              <a href="https://edutoolshub.onrender.com/" target="_blank" rel="noopener" class="project-link" aria-label="Demo Site">
+              <a href="https://edutoolshub.allkvd.dev/" target="_blank" rel="noopener" class="project-link" aria-label="Demo Site">
                 <svg fill="none" stroke="currentColor" stroke-width="2" width="20" height="20" viewBox="0 0 24 24"><path d="M10 13a5 5 0 007.54.54l3-3a5 5 0 00-7.07-7.07l-1.72 1.71" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 11a5 5 0 00-7.54-.54l-3 3a5 5 0 007.07 7.07l1.71-1.71" stroke-linecap="round" stroke-linejoin="round"/></svg>
               </a>
             </div>
@@ -294,9 +294,10 @@ Type 'help' to see available commands.</pre>
           <h3 class="project-name">EduToolsHub</h3>
           <p class="project-type">[Fault-Tolerant Workflow Automation Platform]: Django application combining external service integrations with fallback handling.</p>
           <ul class="project-details">
-            <li>Integrated <strong>4 external service APIs</strong> into the Django application, using <strong>5-second request timeouts</strong> and fallback results when providers fail.</li>
+            <li>Integrated 4 external learning-resource providers with 5-second request timeouts and provider-isolated failure handling that preserves results from available sources.</li>
             <li>Built a server-rendered Django application with input validation and configured application logging.</li>
           </ul>
+          <p><a href="https://edutoolshub.onrender.com/" target="_blank" rel="noopener">Alternate hosted site</a></p>
           <div class="tech-tags">
             <span>Django</span><span>Python</span><span>Requests</span>
           </div>
@@ -314,7 +315,7 @@ Type 'help' to see available commands.</pre>
               <a href="https://youtu.be/pIHj1mT5XzU" target="_blank" rel="noopener" class="project-link" aria-label="Video Demo">
                 <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
               </a>
-              <a href="https://sociasphere.onrender.com/" target="_blank" rel="noopener" class="project-link" aria-label="Demo Site">
+              <a href="https://sociasphere.allkvd.dev/" target="_blank" rel="noopener" class="project-link" aria-label="Demo Site">
                 <svg fill="none" stroke="currentColor" stroke-width="2" width="20" height="20" viewBox="0 0 24 24"><path d="M10 13a5 5 0 007.54.54l3-3a5 5 0 00-7.07-7.07l-1.72 1.71" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 11a5 5 0 00-7.54-.54l-3 3a5 5 0 007.07 7.07l1.71-1.71" stroke-linecap="round" stroke-linejoin="round"/></svg>
               </a>
             </div>
@@ -323,13 +324,31 @@ Type 'help' to see available commands.</pre>
           <p class="project-type">[Social Networking &amp; Feed Platform]: Django application for social profiles, feeds, discovery, and real-time communication.</p>
           <ul class="project-details">
             <li>Built a Django social platform with authenticated profiles, feeds, posts, messaging, communities, notifications, and moderation.</li>
-            <li>Implemented cursor-paginated feeds and discovery, with real-time messaging and notifications through Django Channels.</li>
+            <li>Implemented cursor-paginated feeds with 15 posts per page and real-time messaging and notifications through Django Channels.</li>
           </ul>
           <div class="tech-tags">
             <span>Django</span><span>Python</span><span>SQLite</span><span>HTML/CSS</span><span>Pillow</span>
           </div>
         </div>
 
+        <div class="project-card fade-in">
+          <h3 class="project-name">TermsGuard</h3>
+          <ul class="project-details"><li>Built a consent-driven browser extension and local URL analyzer for reviewing Terms of Service and Privacy Policies, with local analysis and optional hosted AI.</li><li>Added plain-language summaries, clause categories, evidence quotes, extraction-limit details, and saved-policy comparisons, with browser-local report history capped at 50 entries.</li></ul>
+          <div class="tech-tags"><span>JavaScript</span><span>HTML</span><span>CSS</span><span>WebExtensions APIs</span><span>Node.js</span></div>
+          <div class="project-links project-text-links"><a href="https://termsguard.allkvd.dev/" target="_blank" rel="noopener">Live site</a><a href="https://github.com/kvdhanush06/TermsGuard" target="_blank" rel="noopener">GitHub</a></div>
+        </div>
+        <div class="project-card fade-in">
+          <h3 class="project-name">AI Tools Directory</h3>
+          <ul class="project-details"><li>Built a searchable static directory for discovering AI tools by category, audience, and use case, with tool details, comparisons, alternatives, and practical guides.</li><li>Added structured metadata, a sitemap, crawler directives, and claim-freshness information for search and machine-readable discovery.</li></ul>
+          <div class="tech-tags"><span>Astro</span><span>TypeScript</span><span>JavaScript</span><span>HTML</span><span>CSS</span><span>Netlify</span></div>
+          <div class="project-links project-text-links"><a href="https://aitoolsdirectory.allkvd.dev/" target="_blank" rel="noopener">Live site</a><a href="https://github.com/kvdhanush06/ai-tools-directory" target="_blank" rel="noopener">GitHub</a></div>
+        </div>
+        <div class="project-card fade-in">
+          <h3 class="project-name">Droply</h3>
+          <ul class="project-details"><li>Built a browser-based transfer tool for files, folders, and text using WebRTC DataChannels, with WebSocket signaling and configured TURN connectivity for networks that require a relay.</li><li>Added receiver consent, optional password-protected encryption, 16 KiB chunks, supported reconnection recovery, and SHA-256 file-integrity verification.</li></ul>
+          <div class="tech-tags"><span>React</span><span>TypeScript</span><span>Node.js</span><span>WebSocket</span><span>WebRTC</span><span>Vite</span><span>Docker</span></div>
+          <div class="project-links project-text-links"><a href="https://droply.allkvd.dev/" target="_blank" rel="noopener">Live site</a><a href="https://github.com/kvdhanush06/Droply" target="_blank" rel="noopener">GitHub</a></div>
+        </div>
       </div>
     </div>
   </section>

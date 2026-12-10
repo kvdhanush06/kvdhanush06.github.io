@@ -33,26 +33,50 @@
 
 ## Featured Projects
 
-### CogniitSearch — Distributed Retrieval-Augmented Search Platform
+### CogniitSearch
+- Built a retrieval pipeline with 3 BullMQ workflow queues for search, crawling, and answer generation, with retry handling.
+- Implemented Redis caching with a 1-hour search TTL and 24-hour context TTL, alongside query rewriting, streamed answers, citation checks, and multi-turn research workflows.
+- Tech Stack: TypeScript, Node.js, Express.js, Redis, BullMQ, PostgreSQL, Supabase, React, Docker, Nginx
+- Live: https://cogniitsearch.allkvd.dev/
+- Repository: https://github.com/kvdhanush06/CogniitSearch
 
-- Architected a distributed retrieval platform coordinating 5 external services and queue-backed workers processing 14 concurrent jobs with retries and fault-tolerant recovery across search, retrieval, and LLM generation stages.
-- Reduced redundant retrieval workloads through multi-layer Redis caching (1-hour query TTL, 24-hour content TTL), while implementing query rewriting, response streaming, citation validation, and multi-turn AI workflows.
-- Tech Stack: TypeScript, Node.js, Express.js, Redis, BullMQ, PostgreSQL, Supabase, React, Docker, Nginx.
-- Live: https://cogniitsearch.allkvd.dev/ | Repository: https://github.com/kvdhanush06/CogniitSearch
+### EduToolsHub
+- Integrated 4 external learning-resource providers with 5-second request timeouts and provider-isolated failure handling that preserves results from available sources.
+- Built a server-rendered Django application with input validation and configured application logging.
+- Tech Stack: Django, Python, Requests
+- Live: https://edutoolshub.allkvd.dev/
+- Alternate live: https://edutoolshub.onrender.com/
+- Repository: https://github.com/kvdhanush06/EduToolsHub
+- Demo: https://youtu.be/Fe0io0Mu53A
 
-### EduToolsHub — Fault-Tolerant Workflow Automation Platform
+### SociaSphere
+- Built a Django social platform with authenticated profiles, feeds, posts, messaging, communities, notifications, and moderation.
+- Implemented cursor-paginated feeds with 15 posts per page and real-time messaging and notifications through Django Channels.
+- Tech Stack: Django, Python, SQLite, HTML/CSS, Pillow
+- Live: https://sociasphere.allkvd.dev/
+- Repository: https://github.com/kvdhanush06/SociaSphere
+- Demo: https://youtu.be/pIHj1mT5XzU
 
-- Integrated 4 external service APIs into a monolithic controller layer, enforcing explicit 5-second timeout boundaries and structured fallback schemas.
-- Built a secure, server-side rendered application utilizing a 3-layer input validation pipeline coupled with a dictionary-configured framework for structured logging.
-- Tech Stack: Django, Python, Requests.
-- Live: https://edutoolshub.onrender.com/ | Demo: https://youtu.be/Fe0io0Mu53A | Repository: https://github.com/kvdhanush06/EduToolsHub
+### TermsGuard
+- Built a consent-driven browser extension and local URL analyzer for reviewing Terms of Service and Privacy Policies, with local analysis and optional hosted AI.
+- Added plain-language summaries, clause categories, evidence quotes, extraction-limit details, and saved-policy comparisons, with browser-local report history capped at 50 entries.
+- Tech Stack: JavaScript, HTML, CSS, WebExtensions APIs, Node.js
+- Live: https://termsguard.allkvd.dev/
+- Repository: https://github.com/kvdhanush06/TermsGuard
 
-### SociaSphere — Distributed Feed Optimization Engine & Session Service
+### AI Tools Directory
+- Built a searchable static directory for discovering AI tools by category, audience, and use case, with tool details, comparisons, alternatives, and practical guides.
+- Added structured metadata, a sitemap, crawler directives, and claim-freshness information for search and machine-readable discovery.
+- Tech Stack: Astro, TypeScript, JavaScript, HTML, CSS, Netlify
+- Live: https://aitoolsdirectory.allkvd.dev/
+- Repository: https://github.com/kvdhanush06/ai-tools-directory
 
-- Developed a secure session-based authentication pipeline with JWT handling and server-side request validation to protect database entities from malformed payloads.
-- Reduced feed query complexity from O(N) relational round-trips to O(1) single-query execution using relationship prefetching and database annotations.
-- Tech Stack: Django, Python, PostgreSQL, REST APIs, JWT.
-- Live: https://sociasphere.onrender.com/ | Demo: https://youtu.be/pIHj1mT5XzU | Repository: https://github.com/kvdhanush06/SociaSphere
+### Droply
+- Built a browser-based transfer tool for files, folders, and text using WebRTC DataChannels, with WebSocket signaling and configured TURN connectivity for networks that require a relay.
+- Added receiver consent, optional password-protected encryption, 16 KiB chunks, supported reconnection recovery, and SHA-256 file-integrity verification.
+- Tech Stack: React, TypeScript, Node.js, WebSocket, WebRTC, Vite, Docker
+- Live: https://droply.allkvd.dev/
+- Repository: https://github.com/kvdhanush06/Droply
 
 ## Technical Skills
 
