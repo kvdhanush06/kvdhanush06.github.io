@@ -209,7 +209,7 @@
         addResponse(
           '<pre>' +
           'About Me\n' +
-          'I focus on backend systems, distributed architectures, APIs, and data-intensive applications. I am a former Software Engineer Intern at StudyCubs and AK Capital Advisors, a contributor to Prefect FastMCP, and a Smart India Hackathon 2023 National Round Qualifier.' +
+          'Backend & Systems Software Engineer focused on distributed architectures, APIs, and data-intensive applications. Former Software Engineer Intern at StudyCubs and AK Capital Advisors; open-source contributor to Prefect FastMCP.' +
           '</pre>'
         );
         break;
@@ -225,15 +225,16 @@
           'Reworked a daily health and performance scoring pipeline across 3 input groups: wearable metrics, cognitive-test results, and fitness-profile data to apply updated scoring rules and handle missing inputs.\n' +
           'Added a JSONB-backed daily score model and migration, then connected persisted scores to AI coaching tools and updated the related service, response schemas, and prompts.\n' +
           'Updated 2 dashboard endpoints for metrics and insights, refining their responses and scoring behavior for missing cognitive-test results and user fitness-profile inputs.\n' +
-          'Python\nFastAPI\nPostgreSQL\nSQLAlchemy\nAlembic\n' +
+          'Tech Stack: Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic\n' +
+          '\n' +
           'Software Engineer Intern\n' +
           'June 2025 – August 2025\n' +
           'AK Capital Advisors\n' +
           'Remote — Pune, Maharashtra, India\n' +
-          'Implemented mobile and email OTP authentication flows covering 2 verification channels, user registration, and JWT access-token issuance; also added user profile, preference, and referral-code workflows.\n' +
+          'Added mobile OTP login and registration endpoints and email OTP registration verification endpoints, with JWT access-token issuance and user profile, preference, and referral-code workflows.\n' +
           'Built credit-card and personal-loan application workflows, including 2 application domains, bank and document mappings, document uploads, admin views, and related Alembic migration repairs.\n' +
-          'Added credit-card catalog loading and popularity ranking, profile-based recommendations, a centralized API error catalog, and Gmail API email delivery with error handling.\n' +
-          'FastAPI\nPostgreSQL\nSQLAlchemy\nAlembic\nSupabase' +
+          'Added credit-card catalog loading and popularity ranking, profile-based recommendations, and a centralized API error catalog.\n' +
+          'Tech Stack: Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic, Supabase\n' +
           '</pre>'
         );
         break;
@@ -303,7 +304,7 @@
           '\nFixed repeated FastAPI TestClient runs by adding a reusable session-manager wrapper and tests for the non-reentrant Streamable HTTP lifecycle. [PR #3736]\n' +
           'Fixed OAuth proxy token exchange to preserve verified upstream identity claims in the resulting access token\'s session state. [PR #3750]\n' +
           'Corrected OpenAPI-to-JSON Schema conversion for nullable fields by including null in enum constraints, aligning generated tool input schemas with OpenAPI 3.0 nullable behavior. [PR #3768]\n' +
-          'FastAPI\nPydantic\nOAuth2/JWT' +
+          'Python\nFastAPI\nPydantic\nOAuth2/JWT' +
           '</pre>'
         );
         break;
@@ -313,15 +314,45 @@
           '<pre>' +
           'Technical Skills\n' +
           'Languages\n' +
-          'Python\nJavaScript\nTypeScript\nSQL\nJava\nC/C++\n\n' +
+          'Python\n' +
+          'JavaScript\n' +
+          'TypeScript\n' +
+          'SQL\n' +
+          'Java\n' +
+          'C/C++\n' +
+          '\n' +
           'Frameworks & Libraries\n' +
-          'FastAPI\nExpress.js\nDjango\nReact\nSQLAlchemy\nAlembic\nPydantic\n\n' +
+          'FastAPI\n' +
+          'Express.js\n' +
+          'Django\n' +
+          'React\n' +
+          'SQLAlchemy\n' +
+          'Alembic\n' +
+          'Pydantic\n' +
+          '\n' +
+          'Runtime & Protocols\n' +
+          'Node.js\n' +
+          'OAuth2/JWT\n' +
+          'WebSocket\n' +
+          'WebRTC\n' +
+          '\n' +
           'Databases & Messaging\n' +
-          'PostgreSQL\nRedis\nBullMQ\nSupabase\n\n' +
+          'PostgreSQL\n' +
+          'Redis\n' +
+          'BullMQ\n' +
+          'Supabase\n' +
+          '\n' +
           'Cloud & Infrastructure\n' +
-          'Amazon Web Services (AWS)\nOracle Cloud Infrastructure (OCI)\nDocker\nNginx\n\n' +
+          'Amazon Web Services (AWS)\n' +
+          'Oracle Cloud Infrastructure (OCI)\n' +
+          'Docker\n' +
+          'Nginx\n' +
+          '\n' +
           'Tools\n' +
-          'Git\nGitHub\nPostman' +
+          'Git\n' +
+          'GitHub\n' +
+          'Postman\n' +
+          'Vite\n' +
           '</pre>'
         );
         break;

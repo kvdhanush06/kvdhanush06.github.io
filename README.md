@@ -1,6 +1,6 @@
 # Venkata Dhanush Kakarlamudi
 
-Backend & Systems Software Engineer focused on distributed architectures, APIs, and data-intensive applications.
+Backend & Systems Software Engineer focused on distributed architectures, APIs, and data-intensive applications. Former Software Engineer Intern at StudyCubs and AK Capital Advisors; open-source contributor to Prefect FastMCP.
 
 ## Official Links
 
@@ -23,9 +23,10 @@ Backend & Systems Software Engineer focused on distributed architectures, APIs, 
 
 - **Languages:** Python, JavaScript, TypeScript, SQL, Java, C/C++
 - **Frameworks & Libraries:** FastAPI, Express.js, Django, React, SQLAlchemy, Alembic, Pydantic
+- **Runtime & Protocols:** Node.js, OAuth2/JWT, WebSocket, WebRTC
 - **Databases & Messaging:** PostgreSQL, Redis, BullMQ, Supabase
 - **Cloud & Infrastructure:** Amazon Web Services (AWS), Oracle Cloud Infrastructure (OCI), Docker, Nginx
-- **Tools:** Git, GitHub, Postman
+- **Tools:** Git, GitHub, Postman, Vite
 
 ## Work Experience
 
@@ -43,11 +44,11 @@ Backend & Systems Software Engineer focused on distributed architectures, APIs, 
 
 **June 2025 – August 2025 · Remote — Pune, Maharashtra, India**
 
-- Implemented mobile and email OTP authentication flows covering **2 verification channels**, user registration, and JWT access-token issuance; also added user profile, preference, and referral-code workflows.
+- Added mobile OTP login and registration endpoints and email OTP registration verification endpoints, with JWT access-token issuance and user profile, preference, and referral-code workflows.
 - Built credit-card and personal-loan application workflows, including **2 application domains**, bank and document mappings, document uploads, admin views, and related Alembic migration repairs.
-- Added credit-card catalog loading and popularity ranking, profile-based recommendations, a centralized API error catalog, and Gmail API email delivery with error handling.
+- Added credit-card catalog loading and popularity ranking, profile-based recommendations, and a centralized API error catalog.
 
-**Tech Stack:** FastAPI, PostgreSQL, SQLAlchemy, Alembic, Supabase
+**Tech Stack:** Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic, Supabase
 
 ## Open Source Contributions
 
@@ -57,7 +58,7 @@ Backend & Systems Software Engineer focused on distributed architectures, APIs, 
 - Fixed OAuth proxy token exchange to preserve verified upstream identity claims in the resulting access token's session state. [PR #3750](https://github.com/PrefectHQ/fastmcp/pull/3750)
 - Corrected OpenAPI-to-JSON Schema conversion for nullable fields by including null in enum constraints, aligning generated tool input schemas with OpenAPI 3.0 nullable behavior. [PR #3768](https://github.com/PrefectHQ/fastmcp/pull/3768)
 
-**Tech Stack:** FastAPI, Pydantic, OAuth2/JWT
+**Tech Stack:** Python, FastAPI, Pydantic, OAuth2/JWT
 
 ## Featured Projects
 
