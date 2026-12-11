@@ -74,7 +74,7 @@ Backend & Systems Software Engineer focused on distributed architectures, APIs, 
 - Integrated **4 external learning-resource providers** with **5-second request timeouts** and provider-isolated failure handling that preserves results from available sources.
 - Built a server-rendered Django application with input validation and configured application logging.
 - **Tech Stack:** Django, Python, Requests
-- **Live Demo:** [edutoolshub.onrender.com](https://edutoolshub.onrender.com/) · [edutoolshub.allkvd.dev](https://edutoolshub.allkvd.dev/) · **Video Demo:** [YouTube](https://youtu.be/Fe0io0Mu53A) · **Repository:** [EduToolsHub](https://github.com/kvdhanush06/EduToolsHub)
+- **Live Demo:** [edutoolshub.allkvd.dev](https://edutoolshub.allkvd.dev/) · **Video Demo:** [YouTube](https://youtu.be/Fe0io0Mu53A) · **Repository:** [EduToolsHub](https://github.com/kvdhanush06/EduToolsHub)
 
 ### SociaSphere — Social Networking & Feed Platform
 
