@@ -365,6 +365,10 @@
           'Oracle Cloud Infrastructure 2025 Certified Generative AI Professional\n' +
           'July 2025\n' +
           '<a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=9A0A7CC8C8DBBE15A972B3642518E75372D91D22C1E469A9DCBB6D2E2750F162" target="_blank" rel="noopener">View Credential →</a>\n\n' +
+          'NVIDIA\n' +
+          'Building LLM Applications With Prompt Engineering\n' +
+          'April 2025\n' +
+          '<a href="https://learn.nvidia.com/certificates?id=fZPQ-F1qQWOVo1SjcbS9wA" target="_blank" rel="noopener">View Credential →</a>\n' +
           '</pre>'
         );
         break;

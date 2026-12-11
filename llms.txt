@@ -92,6 +92,7 @@
 ## Certifications
 
 - Oracle Cloud Infrastructure 2025 Certified Generative AI Professional.
+- NVIDIA Building LLM Applications With Prompt Engineering.
 
 ## Honors & Awards
 
